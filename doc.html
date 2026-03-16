@@ -1,0 +1,561 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R&D Formulation/Process Technician I - Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+            color: #1f2937;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .cv-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #059669 0%, #10b981 50%, #34d399 100%);
+            color: white;
+            padding: 3rem 2.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .name {
+            font-size: 2.75rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+            position: relative;
+        }
+
+        .title {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #d1fae5;
+            margin-bottom: 1.5rem;
+            position: relative;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .contact-bar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #ecfdf5;
+        }
+
+        .main-content {
+            padding: 2.5rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #059669;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #10b981;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #059669;
+            border-radius: 50%;
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+            border-left: 4px solid #059669;
+            padding: 1.25rem;
+            border-radius: 0 12px 12px 0;
+            font-size: 0.95rem;
+            color: #374151;
+            line-height: 1.8;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .skill-category {
+            background: #f9fafb;
+            border-radius: 12px;
+            padding: 1.25rem;
+            border: 1px solid #e5e7eb;
+        }
+
+        .skill-category h4 {
+            color: #059669;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .skill-list {
+            list-style: none;
+            font-size: 0.85rem;
+            color: #4b5563;
+            line-height: 1.9;
+        }
+
+        .experience-item {
+            margin-bottom: 1.75rem;
+            padding-left: 1.25rem;
+            border-left: 3px solid #d1fae5;
+            transition: border-color 0.3s;
+        }
+
+        .experience-item:hover {
+            border-left-color: #059669;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.25rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .job-title {
+            font-weight: 700;
+            color: #111827;
+            font-size: 1.05rem;
+        }
+
+        .job-date {
+            font-size: 0.85rem;
+            color: #059669;
+            font-weight: 600;
+            background: #ecfdf5;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+        }
+
+        .company {
+            color: #6b7280;
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+            font-weight: 500;
+        }
+
+        .job-description {
+            font-size: 0.9rem;
+            color: #4b5563;
+            line-height: 1.8;
+        }
+
+        .job-description ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .job-description li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .job-description li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #059669;
+            font-weight: bold;
+        }
+
+        .metric {
+            display: inline-block;
+            background: #d1fae5;
+            color: #065f46;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-right: 0.3rem;
+        }
+
+        .education-item {
+            background: #f9fafb;
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            border: 1px solid #e5e7eb;
+        }
+
+        .degree {
+            font-weight: 700;
+            color: #111827;
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .school {
+            color: #6b7280;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .cert-card {
+            background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+            border-left: 4px solid #059669;
+            padding: 1rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .cert-name {
+            font-weight: 600;
+            color: #065f46;
+            font-size: 0.9rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .cert-org {
+            color: #059669;
+            font-size: 0.8rem;
+        }
+
+        .achievement-box {
+            background: linear-gradient(135deg, #fef3c7, #fde68a);
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 1rem;
+        }
+
+        .achievement-title {
+            font-weight: 700;
+            color: #92400e;
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .achievement-desc {
+            color: #a16207;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .tech-category {
+            background: #f3f4f6;
+            border-radius: 8px;
+            padding: 1rem;
+        }
+
+        .tech-category h4 {
+            color: #059669;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .tech-list {
+            font-size: 0.85rem;
+            color: #4b5563;
+            line-height: 1.8;
+        }
+
+        .affiliations {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .affiliation-item {
+            background: #eff6ff;
+            color: #1e40af;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tech-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .name {
+                font-size: 2rem;
+            }
+
+            .contact-bar {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .main-content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <div class="cv-container">
+        <header class="header">
+            <h1 class="name">[Your Name]</h1>
+            <div class="title">R&D Formulation/Process Technician I</div>
+            <div class="contact-bar">
+                <span class="contact-item">📧 email@example.com</span>
+                <span class="contact-item">📱 (616) 555-XXXX</span>
+                <span class="contact-item">📍 Ada, MI</span>
+                <span class="contact-item">💼 linkedin.com/in/[profile]</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Professional Summary -->
+            <section class="section">
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="summary-box">
+                    Detail-oriented manufacturing professional with <strong>2+ years of experience</strong> in GMP-regulated solid dose manufacturing environments. Proficient in raw material handling, blending operations, and in-process testing for nutritional supplements. Demonstrated expertise in tablet compression, coating processes, and 5S/Lean manufacturing principles. Seeking to leverage hands-on formulation experience and strong documentation skills to contribute to Amway's Nutrition Center of Excellence in developing innovative Nutrilite products.
+                </div>
+            </section>
+
+            <!-- Core Competencies -->
+            <section class="section">
+                <h2 class="section-title">Core Competencies</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Technical Skills</h4>
+                        <ul class="skill-list">
+                            <li>• Solid dose manufacturing (tableting, compression, coating)</li>
+                            <li>• Raw material weighing & dispensing</li>
+                            <li>• Blender/mixer operation (V-blenders, bin blenders)</li>
+                            <li>• Soft gel manufacturing exposure</li>
+                            <li>• Microsoft Office (Excel data tracking, Word SOPs)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Manufacturing Excellence</h4>
+                        <ul class="skill-list">
+                            <li>• 5S & Kaizen continuous improvement</li>
+                            <li>• Cleaning validation (CIP/SIP)</li>
+                            <li>• Batch record documentation</li>
+                            <li>• Lean manufacturing principles</li>
+                            <li>• Equipment troubleshooting</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Quality & Compliance</h4>
+                        <ul class="skill-list">
+                            <li>• GMP/cGMP standards</li>
+                            <li>• SOP development & adherence</li>
+                            <li>• In-process testing (IPQC)</li>
+                            <li>• FDA/FSMA compliance</li>
+                            <li>• Material identity testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Professional Experience -->
+            <section class="section">
+                <h2 class="section-title">Professional Experience</h2>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-title">Manufacturing Technician – Solid Dose Operations</div>
+                        <div class="job-date">Mar 2023 – Present</div>
+                    </div>
+                    <div class="company">NutriHealth Supplements, Grand Rapids, MI</div>
+                    <div class="job-description">
+                        <ul>
+                            <li>Execute batch formulations from <span class="metric">0.5kg lab scale to 20kg pilot scale</span>, following master batch records for tablet and capsule products</li>
+                            <li>Operate manufacturing equipment including <strong>V-blenders, ribbon mixers, tablet presses (rotary and single-station), and film coating pans</strong></li>
+                            <li>Perform in-process quality checks: <strong>blend uniformity, tablet hardness, friability, disintegration, and weight variation</strong></li>
+                            <li>Maintain <span class="metric">99.2% batch right-first-time rate</span> through meticulous attention to weighing accuracy and process parameters</li>
+                            <li>Document all manufacturing activities in batch records with <strong>100% GMP compliance</strong> during regulatory inspections</li>
+                            <li>Implement <strong>5S workplace organization</strong> in weighing and blending areas, reducing material retrieval time by 30%</li>
+                            <li>Participate in <strong>Kaizen events</strong> to streamline changeover processes, decreasing downtime by 15%</li>
+                            <li>Execute <strong>cleaning validation protocols</strong> (CIP and manual cleaning) to prevent cross-contamination between product runs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-title">Production Associate – Dietary Supplements</div>
+                        <div class="job-date">Jun 2022 – Mar 2023</div>
+                    </div>
+                    <div class="company">Wellness Manufacturing Co., Holland, MI</div>
+                    <div class="job-description">
+                        <ul>
+                            <li>Assisted in <strong>soft gel encapsulation</strong> and <strong>solid dose manufacturing</strong> in a cGMP-certified facility</li>
+                            <li>Weighed and dispensed raw materials (vitamins, minerals, botanicals) with <span class="metric">±0.1% accuracy</span> using calibrated balances</li>
+                            <li>Performed <strong>pre-operational equipment checks</strong> and identified maintenance needs before production runs</li>
+                            <li>Supported <strong>pilot-scale trials</strong> for new product formulations, recording observations on blend flowability, compressibility, and coating adhesion</li>
+                            <li>Collaborated with QA to <strong>investigate deviations</strong> and implement corrective actions for out-of-specification results</li>
+                            <li>Trained 3 new operators on <strong>GMP documentation practices</strong> and safety protocols</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Achievements -->
+            <section class="section">
+                <h2 class="section-title">Key Achievements</h2>
+                <div class="achievement-box">
+                    <div class="achievement-title">🏆 Process Improvement</div>
+                    <div class="achievement-desc">Identified inconsistent blending pattern causing tablet weight variation; proposed mixer speed adjustment that reduced rejects by 22%</div>
+                </div>
+                <div class="achievement-box">
+                    <div class="achievement-title">📋 Documentation Excellence</div>
+                    <div class="achievement-desc">Zero observations on batch records during FDA-style mock inspection (2024)</div>
+                </div>
+                <div class="achievement-box">
+                    <div class="achievement-title">👥 Training Support</div>
+                    <div class="achievement-desc">Developed visual work instructions for cleaning procedures, improving training efficiency for new hires</div>
+                </div>
+                <div class="achievement-box">
+                    <div class="achievement-title">🛡️ Safety Record</div>
+                    <div class="achievement-desc">18 months incident-free; recognized for proactive hazard identification in weighing area</div>
+                </div>
+            </section>
+
+            <!-- Education & Certifications -->
+            <section class="section">
+                <h2 class="section-title">Education & Certifications</h2>
+                <div class="education-item">
+                    <div class="degree">Associate of Applied Science in Chemical Technology</div>
+                    <div class="school">Grand Rapids Community College, Grand Rapids, MI | Graduated: May 2022</div>
+                    <div style="font-size: 0.85rem; color: #6b7280; margin-top: 0.5rem; line-height: 1.6;">
+                        <strong>Relevant Coursework:</strong> Organic Chemistry, Pharmaceutical Manufacturing, Quality Control Methods, Industrial Safety<br>
+                        <strong>Capstone Project:</strong> Developed SOP for vitamin C stability testing in multivitamin formulations
+                    </div>
+                </div>
+
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-name">cGMP for Dietary Supplements</div>
+                        <div class="cert-org">NSF International, 2023</div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-name">OSHA 10-Hour General Industry Safety</div>
+                        <div class="cert-org">2022</div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-name">HACCP Principles</div>
+                        <div class="cert-org">International HACCP Alliance, 2022</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Proficiencies -->
+            <section class="section">
+                <h2 class="section-title">Technical Proficiencies</h2>
+                <div class="tech-grid">
+                    <div class="tech-category">
+                        <h4>Equipment</h4>
+                        <div class="tech-list">
+                            V-blenders, ribbon mixers, bin blenders, tablet presses (Korsch, Manesty), coating pans, fluid bed dryers, encapsulators, analytical balances, hardness testers, friability apparatus
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h4>Software & Systems</h4>
+                        <div class="tech-list">
+                            Microsoft Excel (data entry, basic formulas, batch tracking), Microsoft Word (SOP documentation), ERP/MRP systems (SAP exposure), LIMS (basic navigation)
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h4>Methodologies</h4>
+                        <div class="tech-list">
+                            5S, Kaizen, Lean Manufacturing, SOP authoring, batch record review, cleaning validation, material identity testing (organoleptic, FTIR exposure)
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h4>Quality Testing</h4>
+                        <div class="tech-list">
+                            Blend uniformity, tablet hardness, friability, disintegration, weight variation, moisture analysis, in-process QC checks
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Professional Affiliations -->
+            <section class="section">
+                <h2 class="section-title">Professional Affiliations</h2>
+                <div class="affiliations">
+                    <span class="affiliation-item">International Society for Pharmaceutical Engineering (ISPE) – Student Member</span>
+                    <span class="affiliation-item">American Association for Laboratory Accreditation (A2LA) – Follower</span>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
